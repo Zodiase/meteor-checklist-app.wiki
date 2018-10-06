@@ -4,7 +4,7 @@ Whenever I move, I would have to update my address on many websites. Important o
 
 So this would be a list that's needed every time I move and every update needs to be done, sooner or later. And the list would probably keep growing.
 
-With this app, the user would essentially create a checklist template that maintains the list of places that needs to be updated with the latest address after moving. Then after moving, spawn a new instance of the checklist to keep track of what places have been updated and what have not.
+With this app, I would essentially create a checklist template that maintains the list of places that needs to be updated with the latest address after moving. Then after every moving, I would spawn a new instance of the checklist to keep track of what places have been updated and what have not.
 
 ### Side note
 
